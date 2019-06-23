@@ -9,9 +9,16 @@ Each server is a set size. In the test cluster, they are either 2000x2000 for We
 **Note:** It is important that the train is not stationed in station A as Clusterio will only teleport a train on the event when the train arrives at a station, not if a train is already in the station.
 
 4. Select Novegrad from the "Clusterio Trainstops" window to the left of the main train schedule window:
+
 ![img1](https://user-images.githubusercontent.com/15131572/59979431-cc56d880-95df-11e9-9238-11c5fb238f80.png)
 
-5. Double-click 'Station B'. This should add the station to the train schedule like so:
+5. Double-click 'Station B': 
+
+![img2](https://user-images.githubusercontent.com/15131572/59979441-f60fff80-95df-11e9-9569-6196f29334ea.png)
+
+This should add the station to the train schedule like so:
+
+![img3](https://user-images.githubusercontent.com/15131572/59979446-01fbc180-95e0-11e9-80b4-36f90be137d7.png)
 
 **Note:** The "Circuit T=T" condition tells Clusterio to try and teleport this train to the next station in the schedule.
 
