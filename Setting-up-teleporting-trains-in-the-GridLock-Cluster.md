@@ -4,7 +4,7 @@ Each server is a set size. In the test cluster, they are either 2000x2000 for We
 
 2. On the Novegrad server, create a train station called 'Station B' in the teleport zone called 'West to Westeros'
 
-3. Create a train in Westeros that is NOT stationed in Station A and add the 'Station A' to the train schedule using the normal Factorio way ('+ Add station' button). 
+3. Create a train in Westeros that is NOT stationed in Station A and add 'Station A' to the train schedule using the normal Factorio way ('+ Add station' button). 
 
 **Note:** It is important that the train is not stationed in station A as Clusterio will only teleport a train on the event when the train arrives at a station, not if a train is already in the station.
 
